@@ -89,18 +89,32 @@ Also: **[llm-semantic-cache](https://github.com/sunilmehta-si/llm-semantic-cache
 
 ## Upstream
 
+10 merged, 12 in review, 1 reported.
+
 | Project | Contribution | Status |
 | :--- | :--- | :--- |
 | [Argo CD](https://github.com/argoproj/argo-cd/pull/30374) | Documented OCI repositories over plain HTTP (`insecureOCIForceHttp`, `type: oci` secrets) | **Merged** |
 | [MLflow](https://github.com/mlflow/mlflow/pull/27173) | Model downloads no longer modify signed model directories, which broke signature verification. [Reported](https://github.com/mlflow/mlflow/issues/27051), then fixed. | **Merged** |
 | [NVIDIA KAI Scheduler](https://github.com/NVIDIA/KAI-Scheduler/pull/2498) | Corrected the GPU fractioning docs to the names the subchart and operator use | **Merged** |
 | [llm-d inference simulator](https://github.com/llm-d/llm-d-inference-sim/pull/910) | Render requests no longer fail with `EOF` when vLLM closes an idle connection. [Reported](https://github.com/llm-d/llm-d-inference-sim/issues/909), then fixed. | **Merged** |
-| [KServe](https://github.com/kserve/kserve/pull/6472) | Security: every Python lock moved off the certifi that still trusted the compromised emSign roots | In review |
+| [KServe website](https://github.com/kserve/website/pull/766) | Install docs: create the `kserve` namespace before applying the manifest | **Merged** |
+| [k8sgpt](https://github.com/k8sgpt-ai/k8sgpt/pull/1953) | The Pod analyzer names a failing liveness or startup probe as the reason a container was restarted. [Reported](https://github.com/k8sgpt-ai/k8sgpt/issues/1941), then fixed. | **Merged** |
+| [KAITO](https://github.com/kaito-project/kaito/pull/2554) | The monitoring guide listed metric names from vLLM 0.8.2; updated for vLLM 0.32.0 | **Merged** |
+| [Kthena](https://github.com/volcano-sh/kthena/pull/2058) | The runtime reads `vllm:inter_token_latency_seconds`, vLLM's new name, and reports it as `kthena:time_per_output_token_seconds` | **Merged** |
+| [KubeStellar console](https://github.com/kubestellar/console/pull/25108) | The console's Prometheus queries ask for the metric names current vLLM exports | **Merged** |
+| [Lemonade](https://github.com/lemonade-sdk/lemonade/pull/4239) | vLLM telemetry reads the KV cache and waiting-request metrics under the names vLLM exports | **Merged** |
+| [Kubernetes docs](https://github.com/kubernetes/website/pull/59183) | The documented failed `postStart` hook event was out of date; updated to the one a current cluster reports, checked on kind | In review |
+| [Kueue](https://github.com/kubernetes-sigs/kueue/pull/18491) | Dependabot waits 14 days before it proposes a new release | In review |
+| [etcd-operator](https://github.com/etcd-io/etcd-operator/pull/544) | The operator no longer carries on without its TLS certificates when provisioning fails | In review |
+| [llm-d router](https://github.com/llm-d/llm-d-router/pull/4231) | Render requests are resent when vLLM closes a reused connection, instead of failing the request | In review |
+| [Open Data Hub](https://github.com/opendatahub-io/odh-model-controller/pull/1024) | The vLLM-Omni dashboard's KV cache panel queries `vllm:kv_cache_usage_perc` | In review |
+| [llm-d benchmark](https://github.com/llm-d/llm-d-benchmark/pull/2185) | Cluster-state diagnostics query `vllm:kv_cache_usage_perc`, the metric current vLLM exports | In review |
+| [KubeAI](https://github.com/kubeai-project/kubeai/pull/799) | Model flags for current vLLM: drops the flags vLLM 0.11 rejects | In review |
+| [Vector Inference](https://github.com/VectorInstitute/vector-inference/pull/335) | `vec-inf` metrics read the metric names current vLLM exports | In review |
+| [AI Runway](https://github.com/ai-runway/airunway/pull/472) | Metric names updated to the ones current vLLM exports | In review |
 | [Tesla vehicle-command](https://github.com/teslamotors/vehicle-command/pull/529) | Fixed key storage rejecting valid P-256 keys whose scalar starts with a zero byte, about one key in 256 | In review |
 | [xAI Python SDK](https://github.com/xai-org/xai-sdk-python/pull/241) | Shipped the missing `py.typed` marker, so type checkers use the SDK's annotations | In review |
 | [X API CLI (xurl)](https://github.com/xdevplatform/xurl/pull/108) | The webhook server fails fast without an ngrok token instead of hanging | In review |
-| [etcd-operator](https://github.com/etcd-io/etcd-operator/pull/544) | The operator no longer carries on without its TLS certificates when provisioning fails | In review |
-| [KServe website](https://github.com/kserve/website/pull/766) | Install docs: create the `kserve` namespace before applying the manifest | In review |
 | [Kubeflow Pipelines](https://github.com/kubeflow/pipelines/issues/15056) | A compiler bug: a multi-line default value makes the compiled pipeline YAML invalid. Fix ready. | Reported |
 
 ## Tools

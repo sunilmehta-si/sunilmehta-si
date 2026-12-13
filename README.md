@@ -18,7 +18,7 @@
   <a href="mailto:sunilmehta695@gmail.com">Email</a>
 </p>
 
-I'm **Sunil Mehta**, Founding Lead DevOps & MLOps Engineer at **[ORGN](https://orgn.com)**, based in Gurugram and open to remote roles. For 9+ years I have built and run the platforms AI products depend on, from multi-cloud Kubernetes and confidential GPU compute to secure delivery and cost governance.
+I'm **Sunil Mehta**, Founding Lead DevOps & MLOps Engineer at **[BlackBit](https://www.blackbit.sh)** (formerly Orgn), based in Gurugram and open to remote roles. For 9+ years I have built and run the platforms AI products depend on, from multi-cloud Kubernetes and confidential GPU compute to secure delivery and cost governance.
 
 In the open I build benchmarks and tools that answer questions a platform team has to answer, and I send the fixes I find upstream.
 
@@ -82,7 +82,7 @@ Also: **[llm-semantic-cache](https://github.com/sunilmehta-si/llm-semantic-cache
 | 09 Nov 2026 | **kubernetes-secure-mlops-pipeline** `v0.8.0` | [Every pin is held back](https://github.com/sunilmehta-si/kubernetes-secure-mlops-pipeline/releases/tag/v0.8.0) until its release is 14 days old, and reported when it drifts. |
 | 04 Nov 2026 | **agentic-code-review-tool** `v0.11.1` | [A false positive](https://github.com/sunilmehta-si/agentic-code-review-tool/releases/tag/v0.11.1) found by sweeping Inspect AI: 1,124 findings from one rule, down to 8. |
 
-## The platform I run at ORGN
+## The platform I run at BlackBit
 
 | Ship | Guard | Run | Watch & own |
 | :--- | :--- | :--- | :--- |

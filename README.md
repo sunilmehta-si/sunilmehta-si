@@ -18,7 +18,7 @@
   <a href="mailto:sunilmehta695@gmail.com">Email</a>
 </p>
 
-I'm **Sunil Mehta**, Founding Lead DevOps & MLOps Engineer at **[BlackBit](https://www.blackbit.sh)** (formerly Orgn), based in Gurugram and open to remote roles. For 9+ years I have built and run the platforms AI products depend on, from multi-cloud Kubernetes and confidential GPU compute to secure delivery and cost governance.
+I'm **Sunil Mehta**, Founding Lead DevOps & MLOps Engineer at **[BlackBit](https://www.blackbit.sh)** (formerly Orgn), based in Gurugram and open to remote roles. For 10+ years I have built and run the platforms AI products depend on, from multi-cloud Kubernetes and confidential GPU compute to secure delivery and cost governance.
 
 In the open I build benchmarks and tools that answer questions a platform team has to answer, and I send the fixes I find upstream.
 
